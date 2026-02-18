@@ -1,0 +1,49 @@
+<html>
+<head>
+<title>Results</title>
+<script>
+        function calculate() {
+            var m1=parseFloat(document.getElementById("m1").value);
+            var m2=parseFloat(document.getElementById("m2").value);
+            var m3=parseFloat(document.getElementById("m3").value);
+            var m4=parseFloat(document.getElementById("m4").value);
+            var m5=parseFloat(document.getElementById("m5").value);
+            var total=m1+m2+m3+m4+m5;
+            var average=total/5;
+            var grade;
+            if(average>=90){
+                grade="O";
+            } 
+            else if(average>=80){
+                grade="A+";
+            }
+            else if(average>=70){
+                grade="A";
+            }
+            else if(average>=60){
+                grade="B+";
+            } 
+            else if(average>=50){
+                grade="B";
+            } 
+            else if(average>=40){
+                grade="C";
+            }
+            else{
+                grade="F";
+            }
+            document.getElementById("result").innerHTML="Total Marks = "+total+"<br>"+"Average Marks = "+average+"<br>" +"Grade = "+grade;
+        }
+    </script>
+</head>
+<body>
+    <h2>Enter Marks</h2>
+    Subject 1: <input type="number" id="m1"><br>
+    Subject 2: <input type="number" id="m2"><br>
+    Subject 3: <input type="number" id="m3"><br>
+    Subject 4: <input type="number" id="m4"><br>
+    Subject 5: <input type="number" id="m5"><br><br>
+    <button onclick="calculate()">Calculate</button>
+    <h3 id="result"></h3>
+</body>
+</html>

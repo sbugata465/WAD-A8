@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>Country and Capital</title>
+<link rel="stylesheet" href="style.css">
+<script>
+    function showCapital(){
+        var select=document.getElementById("country");
+        var capital=select.value;
+        document.getElementById("capital").innerHTML="Capital: "+capital;
+    }
+</script>
+</head>
+<body>
+
+<h2>Select a Country</h2>
+
+<select id="country" onchange="showCapital()">
+    <option value="Washington DC">United States</option>
+    <option value="Delhi">India</option>
+    <option value="Tokyo">Japan</option>
+    <option value="London">United Kingdom</option>
+    <option value="Berlin">Germany</option>
+</select>
+<br>
+<br>
+<span id="capital"></span>
+
+</body>
+</html>
